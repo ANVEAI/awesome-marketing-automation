@@ -3,6 +3,8 @@
 
 ## Tools
 
+[Lead Scorer](https://lead-scorer.com/) Plan approved LinkedIn content, qualify leads by offer, and track opportunities from an AI agent using MCP.
+
 [VoiceForms](https://voiceforms.anvevoice.app) Automate voice-powered marketing forms. API + embeds.
 
 ## Contributing
