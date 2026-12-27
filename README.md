@@ -3,6 +3,8 @@
 
 ## Tools
 
+[Sofia](https://www.sofia-post.com/en) Prepare social posts from photos, schedule approved posts and review results.
+
 [VoiceForms](https://voiceforms.anvevoice.app) Automate voice-powered marketing forms. API + embeds.
 
 ## Contributing
